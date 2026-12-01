@@ -1688,6 +1688,89 @@ art('poradnik-aprobaty-dvgw-kiwa-wras','Aprobaty DVGW, KIWA, WRAS, RISE i INiG: 
  ['<a href="do-pobrania.html">Do pobrania: katalogi i dokumenty</a>','<a href="poradnik-zlaczki-zaprasowane-do-gazu.html">Złączki zaprasowane do gazu</a>','<a href="zlaczki-zaprasowane-press.html">Złączki zaprasowane press Besco</a>','<a href="zlaczki-na-wcisk-tectite.html">Złączki na wcisk Tectite</a>'],
  src='Źródło danych: katalogi Besco 2026 i Tectite 2026')
 
+art('poradnik-zlaczki-lutowane-en-1254-ansi-g-size','Złączki lutowane Besco: EN 1254, calowe ANSI seria K i G-size',
+ 'Złączki lutowane: EN 1254, seria K i G-size | Armatex',
+ 'Złączki lutowane Besco: seria 4000 i 5000 wg EN 1254, calowe ANSI B16.22 seria K i G-size do 80 bar. Parametry, numery artykułów, opakowania i zamawianie.',
+ 'Miedziane kształtki lutowane Besco to trzy linie: metryczna EN 1254, calowa seria K i G-size na wysokie ciśnienia. Pokazujemy, czym się różnią, jak je rozpoznać po numerze i jak są pakowane, żeby Twoja hurtownia wydawała klientowi właściwą kształtkę.',5,'''
+        <h2 id="trzy-linie">Trzy linie lutowane w jednej tabeli</h2>
+        <p>Wszystkie trzy linie to miedziane kształtki kapilarne do lutowania miękkiego i twardego. Różnią się wymiarami rur, ciśnieniem i zastosowaniem:</p>
+        <div class="tw"><table>
+        <thead><tr><th></th><th>EN 1254, seria 4000 i 5000</th><th>ANSI B16.22, seria K</th><th>G-size</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Wymiary rur</strong></td><td>metryczne, 6–108 mm</td><td>calowe, 1/4″–4 1/8″</td><td>metryczne z grubością ścianki, 22–76,1 mm</td></tr>
+        <tr><td><strong>Ciśnienie</strong></td><td>25 bar</td><td>25 bar</td><td>20–80 bar</td></tr>
+        <tr><td><strong>Temperatura</strong></td><td>−20…110 °C</td><td>−20…110 °C</td><td>−20…150 °C</td></tr>
+        <tr><td><strong>Zastosowanie według katalogu</strong></td><td>woda, ogrzewanie, gaz, przemysł</td><td>woda, ogrzewanie, gaz, przemysł</td><td>chłodnictwo, przemysł</td></tr>
+        <tr><td><strong>Norma</strong></td><td>EN 1254</td><td>ANSI B16.22</td><td>EN 1254</td></tr>
+        <tr><td><strong>Aprobaty</strong></td><td>DVGW, KIWA, WRAS, atest PZH</td><td>na stronie nie podano</td><td>na stronie nie podano</td></tr>
+        <tr><td><strong>Grupy / indeksy</strong></td><td>26 / 513</td><td>13 / 315</td><td>9 / 65</td></tr>
+        <tr><td><strong>Przykład numeru</strong></td><td><a href="besco-luk-90-wz-lut-5001.html">5001-15</a></td><td><a href="besco-luk-90-wz-ansi-k-k5001.html">K5001-1/2</a></td><td><a href="besco-luk-90-wz-g-size-g5001.html">G5001-22</a></td></tr>
+        </tbody>
+        </table></div>
+        <p>Razem to 893 indeksy lutowane Besco, opisane w jednym katalogu i dostępne w jednej <a href="wyszukiwarka.html">wyszukiwarce</a>.</p>
+        <h2 id="en-1254">Seria 4000 i 5000: metryczne kształtki EN 1254</h2>
+        <p>To podstawowa linia lutowana: średnice 6–108 mm, do 25 bar, od −20 do 110 °C, aprobaty DVGW, KIWA i WRAS oraz atest higieniczny PZH do kontaktu z wodą pitną.</p>
+        <h3>Seria 5000: kształtki bez gwintu</h3>
+        <p>Łuki (<a href="besco-luk-90-wz-lut-5001.html">5001</a>, 5002, 5040, 5041), kolana 5090 i 5092, trójniki, mufy, redukcje, zaślepka 5301, łuk 180° powrotny 5060 i mijanki 5085, 5086. Najwięcej rozmiarów mają <a href="besco-trojnik-redukcyjny-lut-5130.html">trójnik redukcyjny 5130</a> (113), <a href="besco-redukcja-wz-lut-5243.html">redukcja wz 5243</a> (62) i <a href="besco-mufa-redukcyjna-ww-lut-5240.html">mufa redukcyjna ww 5240</a> (54). Półśrubunki mają przyrostek G: 5002G i 5359G.</p>
+        <h3>Seria 4000: elementy z gwintem</h3>
+        <p>Kolana 4090 (GW) i 4092 (GZ), kolano ścienne 4472, trójnik z GW 4130, <a href="besco-zlaczka-z-gw-lut-4270.html">złączka z GW 4270</a>, złączka z GZ 4243 oraz śrubunki 4098, 4330G i 4331. W numerze po myślniku jest średnica rury i gwint w calach: <strong>4270-15.1/2</strong> to 15 mm × 1/2″.</p>
+        <p>Zakres jest szeroki także w średnicach. Łuk 90° wz 5001 ma 18 rozmiarów od 6 × 6 do 108 × 108 mm, w tym 14, 16, 64, 67, 76 i 89 mm.</p>
+        <h2 id="seria-k">Seria K: kształtki calowe ANSI B16.22</h2>
+        <p>Seria K to kształtki według amerykańskiej normy ANSI B16.22 do rur w wymiarach calowych, od 1/4″ do 4 1/8″. Pracują do 25 bar, od −20 do 110 °C.</p>
+        <ul>
+        <li><strong>Numer zaczyna się od K</strong>, a kształt jest taki sam jak w serii metrycznej: <a href="besco-luk-90-wz-ansi-k-k5001.html">K5001</a> to łuk 90° wz, tak jak 5001.</li>
+        <li><strong>Rozmiar jest w calach</strong>: K5001-1/2, a przy większych średnicach ze spacją, np. K5001-1 1/8 to 1-1/8″.</li>
+        <li><strong>Kształt spoza serii metrycznej</strong>: <a href="besco-syfon-p-ansi-k-k5096.html">syfon P K5096</a> (7 rozmiarów).</li>
+        <li><strong>Najwięcej rozmiarów</strong> ma trójnik redukcyjny K5130R (94).</li>
+        </ul>
+        <p>Rozmiaru calowego nie dobiera się na oko do metrycznego. Kształtkę wybiera się do rury, którą ma klient: rura calowa, to seria K.</p>
+        <p>Na stronie dla serii K nie podano aprobat ani atestu PZH. Jeśli klient potrzebuje dokumentu do konkretnego indeksu, zapytaj nas przed sprzedażą.</p>
+        <h2 id="g-size">G-size: kształtki na wysokie ciśnienia</h2>
+        <p>G-size to kształtki 22–76,1 mm na ciśnienia 20–80 bar i temperatury do 150 °C, według katalogu do chłodnictwa i przemysłu. Norma EN 1254.</p>
+        <p>W rozmiarze podana jest też grubość ścianki: <strong>G5001-22</strong> to 22 × 1,5 mm, G5001-42 to 42 × 2,0 mm, a G5001-76 to 76,1 × 3,0 mm.</p>
+        <p>Linia ma 9 grup: łuki 90° i 45° (<a href="besco-luk-90-wz-g-size-g5001.html">G5001</a>, G5002, G5040, G5041), <a href="besco-trojnik-rownoprzelotowy-g-size-g5130.html">trójnik równoprzelotowy G5130</a>, <a href="besco-trojnik-redukcyjny-g-size-g5130r.html">trójnik redukcyjny G5130R</a> (13 rozmiarów), mufę G5270, mufę redukcyjną ww G5240 i redukcję wz G5243.</p>
+        <p><strong>Uwaga przy zamówieniu:</strong> 5001-22 i G5001-22 to ten sam kształt i ta sama średnica, ale inne linie. Pierwsza pracuje do 25 bar, druga należy do linii 20–80 bar. Dopuszczalne ciśnienie dla konkretnego rozmiaru G-size podaje katalog Besco.</p>
+        <h2 id="opakowania">Worek i karton: jak pakowane są kształtki lutowane</h2>
+        <p>Każdy indeks ma w katalogu dwa opakowania zbiorcze: worek i karton. Przykłady:</p>
+        <div class="tw"><table>
+        <thead><tr><th>Nr artykułu</th><th>Rozmiar</th><th>Worek</th><th>Karton</th></tr></thead>
+        <tbody>
+        <tr><td><a href="besco-luk-90-wz-lut-5001.html">5001-15</a></td><td>15 × 15 mm</td><td>25 szt.</td><td>300 szt.</td></tr>
+        <tr><td><a href="besco-luk-90-wz-lut-5001.html">5001-22</a></td><td>22 × 22 mm</td><td>10 szt.</td><td>100 szt.</td></tr>
+        <tr><td><a href="besco-luk-90-wz-lut-5001.html">5001-54</a></td><td>54 × 54 mm</td><td>1 szt.</td><td>8 szt.</td></tr>
+        <tr><td><a href="besco-zlaczka-z-gw-lut-4270.html">4270-15.1/2</a></td><td>15 × 1/2″</td><td>10 szt.</td><td>200 szt.</td></tr>
+        <tr><td><a href="besco-luk-90-wz-ansi-k-k5001.html">K5001-1/2</a></td><td>1/2″</td><td>100 szt.</td><td>800 szt.</td></tr>
+        <tr><td><a href="besco-luk-90-wz-g-size-g5001.html">G5001-22</a></td><td>22 × 1,5 mm</td><td>10 szt.</td><td>100 szt.</td></tr>
+        </tbody>
+        </table></div>
+        <p>Im większa średnica, tym mniej sztuk w worku i kartonie. Na stronie każdej grupy ilość do zapytania wybierzesz w sztukach, workach albo kartonach, co ułatwia zatowarowanie pod rotację.</p>
+        <h2 id="dla-hurtowni">Co to oznacza dla hurtowni</h2>
+        <ul>
+        <li><strong>Pytaj o rurę.</strong> Metryczna, calowa czy G-size z grubością ścianki: od tego zależy, z której linii wydasz kształtkę.</li>
+        <li><strong>Pytaj o ciśnienie i medium.</strong> Woda i ogrzewanie to zwykle seria 4000 i 5000. Gdy klient mówi o chłodnictwie albo wysokim ciśnieniu, sprawdź G-size.</li>
+        <li><strong>Opisz półkę.</strong> Kształtki z różnych linii różnią się w numerze tylko literą K albo G na początku. Osobne miejsca i opisy na półkach ograniczają pomyłki przy ladzie.</li>
+        <li><strong>Miej pod ręką dokumenty.</strong> Do linii EN 1254 jest atest PZH. Udostępniamy go hurtowniom w <a href="do-pobrania.html">bazie dokumentów</a> po weryfikacji. Co oznaczają skróty aprobat, wyjaśnia poradnik <a href="poradnik-aprobaty-dvgw-kiwa-wras.html">Aprobaty DVGW, KIWA, WRAS</a>.</li>
+        </ul>
+        <p>Numery kształtów powtarzają się w liniach lutowanych i press: 5001 to łuk 90° wz lutowany, a GP5001 to ten sam kształt w press V. Więcej w poradniku <a href="poradnik-numery-artykulow-besco.html">Jak czytać numery artykułów Besco</a>.</p>
+        <h2 id="jak-zamowic">Jak zamówić albo zapytać o wycenę</h2>
+        <ol>
+        <li>Otwórz <a href="wyszukiwarka.html">wyszukiwarkę produktów</a> i wybierz linię: miedź lutowana EN 1254, calowa seria K albo G-size.</li>
+        <li>Wejdź w grupę, np. <a href="besco-luk-90-wz-lut-5001.html">łuk 90° wz 5001</a>, i dodaj potrzebne rozmiary do listy.</li>
+        <li>Wyślij listę do wyceny. Ofertę przygotujemy w ciągu jednego dnia roboczego.</li>
+        </ol>
+        <p>Masz numery artykułów z własnego systemu? Wpisz je w <a href="kontakt.html#formularz">formularzu zapytania</a>. Pełny katalog Besco z numerami artykułów i opakowaniami pobierzesz w dziale <a href="do-pobrania.html">Do pobrania</a>. Pytania o dobór kształtek: 513 191 502, pn–pt 7:00–18:00.</p>
+        <h2 id="pytania">Najczęstsze pytania</h2>
+        <h3>Do jakiego lutowania są kształtki Besco?</h3>
+        <p>To kształtki kapilarne do lutowania miękkiego i twardego.</p>
+        <h3>Czym różni się seria K od serii 5000?</h3>
+        <p>Seria 5000 jest metryczna (6–108 mm) według EN 1254, a seria K to kształtki calowe 1/4″–4 1/8″ według ANSI B16.22. Kształty mają te same numery, np. 5001 i K5001 to łuk 90° wz.</p>
+        <h3>Do czego są kształtki G-size?</h3>
+        <p>Do chłodnictwa i przemysłu: średnice 22–76,1 mm, ciśnienia 20–80 bar, temperatury do 150 °C.</p>
+        <h3>Które kształtki lutowane mają atest PZH?</h3>
+        <p>Na stronie atest higieniczny PZH podano dla linii EN 1254 (seria 4000 i 5000). Zakres potwierdza sam certyfikat.</p>''',
+ ['<a href="zlaczki-lutowane.html">Złączki lutowane Besco</a>','<a href="poradnik-numery-artykulow-besco.html">Jak czytać numery artykułów Besco</a>','<a href="poradnik-metody-laczenia-rur.html">Porównanie czterech metod łączenia</a>','<a href="wyszukiwarka.html">Wyszukiwarka indeksów</a>','<a href="do-pobrania.html">Do pobrania: katalogi i dokumenty</a>'],
+ src='Źródło danych: katalog Besco 2026 (złączki lutowane EN 1254, ANSI B16.22 i G-size)')
+
 cards=''.join(f'<a class="pcard2" href="{a["slug"]}.html"><span class="label">Poradnik · {a["mins"]} min</span><b>{a["title"]}</b><p>{a["lead"]}</p><span class="pcard2__go" aria-hidden="true">Czytaj →</span></a>' for a in ART)
 porad=phead([('Poradniki','poradniki.html')],'Poradniki','Poradniki dla hurtowni instalacyjnych.',
   'Praktyczna wiedza o złączkach Besco i Pegler Yorkshire: dobór profilu, numery artykułów, gaz, stal węglowa, porównania metod łączenia i aprobaty.')+f'''
